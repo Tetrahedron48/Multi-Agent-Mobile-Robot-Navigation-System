@@ -9,9 +9,6 @@
   logic, testing evidence, simulation reports, benchmark results, and reviews.
 - Complete pipeline trace: `trace.log`.
 
-The final submission page asks for this repository link. The separate
-“Project – Testing” handout is an earlier practice exercise whose source and
-evidence are included here as part of the complete project.
 
 ## Setup
 
