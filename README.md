@@ -1,4 +1,4 @@
-# SCSE 26: Final Project Submission
+# Multi-Agent Mobile Robot Navigation System
 
 This repository contains the group project's analyst, planner, developer, test,
 simulation, and review agents, plus the testing and integration exercises. The teacher's
