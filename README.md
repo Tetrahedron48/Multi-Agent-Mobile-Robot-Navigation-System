@@ -1,13 +1,5 @@
 # Multi-Agent Mobile Robot Navigation System
 
-This repository contains the group project's analyst, planner, developer, test,
-simulation, and review agents, plus the testing and integration exercises. The teacher's
-`test_irsim_with_agent.py` and `run_visual.sh` are kept unchanged. The
-`world_difficult.yaml` file is a copy of the supplied `world_hard.yaml` because
-the assignment names the third world “difficult.”
-
-## Final submission contents
-
 - Agent and orchestration source: `analyst_agent.py`, `planner_agent.py`,
   `developer_agent.py`, `test_agent.py`, `reviewer_agent.py`,
   `reviewer_benchmark_agent.py`, `main.py`, and supporting scripts.
